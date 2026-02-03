@@ -2,7 +2,7 @@
 
 Language: Python 3  
 Level: Easy
-Implement a class `MetricsDatabase` that stores high-frequency metric data and performs efficient range queries and aggregations.
+Goal: Implement a class `MetricsDatabase` that stores high-frequency metric data and performs efficient range queries and aggregations.
 
 ---
 
