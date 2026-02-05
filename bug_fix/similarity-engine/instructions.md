@@ -2,10 +2,7 @@
 - Language: Python 3  
 - Level: Easy
 
-## Goal
-Fix the `calculate_similarity` function.
-
-## Problem
+## Problem Description
 You are building a search engine. You have a matrix of document vectors
 (`doc_matrix`) and a query vector (`query_vec`). You need to calculate the
 cosine similarity between the query and every document.

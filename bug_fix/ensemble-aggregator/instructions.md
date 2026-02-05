@@ -1,7 +1,6 @@
-# Mock Assessment: Weighted Ensemble Classifier
+# Weighted Ensemble Classifier
 - Language: Python 3  
 - Level: Easy
-- Goal: Debug the `EnsembleAggregator` class
 
 ## Problem Description
 You are working on a machine learning pipeline that aggregates predictions from multiple weak classifiers. The system receives an array of integer predictions (class IDs) and an array of confidence weights.

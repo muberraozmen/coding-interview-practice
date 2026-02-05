@@ -1,9 +1,8 @@
-# Mock Assessment 2: The "Boolean Logic" Trap
+# Clean Outliers
+- Language: Python 3  
+- Level: Easy
 
-## Goal
-Fix the `clean_outliers` function.
-
-## Problem
+## Problem Description
 You need to filter data based on multiple conditions:
 
 - Keep values that are not NaN.

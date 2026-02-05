@@ -1,7 +1,6 @@
 # Sensor Data Normalization
 - Language: Python 3  
 - Level: Easy
-- Goal: Fix the `SensorProcessor` class so that it correctly normalizes signal data.
 
 ## Problem Description
 You are maintaining a legacy data processing pipeline for IoT sensors. The data comes in
