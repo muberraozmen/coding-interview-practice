@@ -8,6 +8,10 @@ class SensorProcessor:
         self.threshold = threshold
 
     def _flatten_data(self, nested_data):
+        """
+        Recursively flattens a nested list of SensorReading objects.
+        Returns a list of 'values' lists.
+        """
         flattened = []
         for item in nested_data:
             if isinstance(item, list):
@@ -17,6 +21,12 @@ class SensorProcessor:
         return flattened
 
     def process_signals(self, nested_data):
+        """
+        1. Flattens data.
+        2. Converts to Numpy Array.
+        3. Subtracts the mean of each signal from itself (Row-wise normalization).
+        4. Filters out weak signals.
+        """
         raw_list = self._flatten_data(nested_data)
         
         if not raw_list:

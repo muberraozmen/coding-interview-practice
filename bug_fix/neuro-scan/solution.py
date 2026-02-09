@@ -1,5 +1,4 @@
 import numpy as np
-import pdb
 
 class NeuralAnalyzer:
     def __init__(self, num_neurons, seed=42):
@@ -48,20 +47,3 @@ class NeuralAnalyzer:
         Sum of all activations.
         """
         return np.sum(activations)
-
-# analyzer = NeuralAnalyzer(num_neurons=3)
-
-# # Test 1: Normalize activations
-# data = np.array([
-#     [0, 10, 20],  # Range 20
-#     [5, 5, 5]     # Range 0 (Handle div/0)
-# ])
-# norm = analyzer.normalize_activations(data)
-
-# # Test 2: Count firings
-# log = [0.0, 1.0, 0.0, 0.0] 
-# counts = analyzer.count_firings(log)
-
-# # Test 3: Classify neurons
-# dead, hyper = analyzer.classify_neurons(counts)
-
